@@ -1,0 +1,19 @@
+{
+  "country": "FR",
+  "publisher": "DITP, Services Publics +",
+  "source": "https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers",
+  "license": "Licence Ouverte 2.0",
+  "license_evidence": "https://www.data.gouv.fr/datasets/liste-des-experiences-partagees-par-les-usagers",
+  "retrieved": "2026-12-13",
+  "start": "2025-12-01",
+  "end": "2026-11-30",
+  "scope": "France, published voluntary accounts in French public services",
+  "unit": "Unique published experience ID",
+  "question": "How many accounts have a dated first reply?",
+  "numerator": 34003,
+  "denominator": 40800,
+  "method": "Use the 13 December 2026 export. Keep the first row per ID published in the inclusive window. Count first reply dates on or after publication. Reproduce with https://publicservicesthat.work/analyser.py",
+  "bias": "People who never post and moderated-out experiences are absent. Recent accounts have shorter follow-up.",
+  "alternative": "A missing date may reflect an undated reply. The reply does not establish resolution.",
+  "ai": "AI assisted with extraction code and wording."
+}
